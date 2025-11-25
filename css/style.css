@@ -1,0 +1,341 @@
+/* ---------- Portafy Studio - style.css ---------- */
+/* Luxury Gold + Minimal Pro */
+/* Responsive sidebar + content + animated card */
+
+/* Import font (will work si hay internet) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg:#0A0A0A;               /* Negro carbón */
+  --panel:#111111;            /* Panel oscuro */
+  --muted:#1E1E1E;            /* Gris oscuro */
+  --gold:#D4AF37;             /* Oro suave */
+  --gold-2:#b7922c;          /* Oro secundario */
+  --glass: rgba(255,255,255,0.03);
+  --text:#EDEDED;
+  --accent:#FAF8F5;
+  --shadow: 0 8px 30px rgba(0,0,0,0.6);
+  --radius:14px;
+  --sidebar-w:260px;
+  --transition: 240ms cubic-bezier(.2,.9,.3,1);
+}
+
+/* Reset */
+*{box-sizing:border-box}
+html,body{
+  height:100%;
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Layout */
+.sidebar{
+  position:fixed;
+  left:0;
+  top:0;
+  bottom:0;
+  width:var(--sidebar-w);
+  padding:28px 18px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.15));
+  border-right:1px solid rgba(212,175,55,0.06);
+  backdrop-filter: blur(6px);
+  display:flex;
+  flex-direction:column;
+  gap:18px;
+  box-shadow: var(--shadow);
+  z-index:50;
+}
+
+/* Sidebar header / logo */
+.sidebar .logo{
+  color:var(--gold);
+  font-weight:700;
+  font-size:24px;
+  letter-spacing:1px;
+  margin:0 8px 6px 8px;
+}
+
+/* Sidebar items */
+.sidebar .item{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 14px;
+  color:var(--accent);
+  text-decoration:none;
+  border-radius:10px;
+  font-weight:500;
+  transition: all var(--transition);
+  user-select:none;
+  cursor:pointer;
+  font-size:15px;
+}
+
+.sidebar .item:hover{
+  transform: translateX(6px);
+  background: linear-gradient(90deg, rgba(212,175,55,0.04), rgba(255,255,255,0.01));
+  color:var(--gold);
+}
+
+.sidebar .item.active{
+  background: linear-gradient(90deg, rgba(212,175,55,0.08), rgba(255,255,255,0.02));
+  color:var(--gold);
+  box-shadow: 0 6px 18px rgba(212,175,55,0.06);
+  transform: translateX(4px);
+}
+
+/* Small caption under sidebar (optional) */
+.sidebar .small{
+  margin-top:auto;
+  font-size:12px;
+  color:rgba(255,255,255,0.45);
+  padding:8px;
+}
+
+/* Content area */
+.content{
+  margin-left:var(--sidebar-w);
+  padding:48px;
+  min-height:100vh;
+  transition: margin-left var(--transition);
+}
+
+/* Page title */
+.title{
+  margin:0 0 20px 0;
+  font-size:32px;
+  font-weight:700;
+  color:var(--accent);
+  letter-spacing:0.2px;
+}
+
+/* Paragraph helper */
+.text{
+  color:rgba(255,255,255,0.72);
+  margin:0 0 18px 0;
+  max-width:760px;
+  line-height:1.6;
+}
+
+/* ---------- Card (bank-like animated) ---------- */
+.card{
+  width:380px;
+  height:220px;
+  border-radius:20px;
+  padding:22px;
+  background: linear-gradient(135deg, #111111 10%, #151515 100%);
+  border:1px solid rgba(212,175,55,0.18);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6), 0 0 20px rgba(212,175,55,0.035) inset;
+  color:var(--accent);
+  transform-style:preserve-3d;
+  transition: transform 350ms cubic-bezier(.2,.9,.3,1), box-shadow 300ms;
+  cursor:grab;
+  will-change:transform;
+  margin-top:18px;
+}
+
+/* card inner content */
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* Title */
+.card h2{
+  margin:0;
+  font-size:20px;
+  color:var(--gold);
+  letter-spacing:0.6px;
+}
+
+/* chip */
+.chip{
+  width:48px;
+  height:34px;
+  border-radius:6px;
+  background: linear-gradient(135deg, var(--gold), var(--gold-2));
+  box-shadow: 0 6px 20px rgba(183,146,44,0.12);
+}
+
+/* card number */
+.card-number{
+  margin-top:28px;
+  font-size:20px;
+  letter-spacing:4px;
+  color:rgba(255,255,255,0.9);
+  user-select:none;
+  transform:translateZ(24px) translateY(0);
+}
+
+/* footer area */
+.card-footer{
+  margin-top:36px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+/* small label */
+.label{
+  font-size:11px;
+  color:var(--gold);
+  margin-bottom:2px;
+  letter-spacing:0.8px;
+}
+
+/* card logo */
+.logo-card{
+  font-weight:700;
+  color:var(--gold);
+  font-size:26px;
+  background: linear-gradient(90deg, rgba(212,175,55,0.06), rgba(255,255,255,0.01));
+  padding:8px 14px;
+  border-radius:10px;
+  box-shadow: 0 8px 30px rgba(212,175,55,0.06);
+}
+
+/* Hover / focus effects for card */
+.card:active{ cursor:grabbing; }
+.card:hover{
+  box-shadow: 0 18px 60px rgba(0,0,0,0.65), 0 0 36px rgba(212,175,55,0.06);
+}
+
+/* ---------- Panels & content cards ---------- */
+.panel{
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+  border-radius: var(--radius);
+  padding:18px;
+  border:1px solid rgba(255,255,255,0.02);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.6);
+}
+
+/* Example grid */
+.grid{
+  display:grid;
+  grid-template-columns: repeat( auto-fit, minmax(260px, 1fr) );
+  gap:18px;
+  margin-top:22px;
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:10px 14px;
+  border-radius:10px;
+  background:linear-gradient(90deg, rgba(212,175,55,0.12), rgba(212,175,55,0.06));
+  color:var(--gold);
+  border:1px solid rgba(212,175,55,0.12);
+  font-weight:600;
+  text-decoration:none;
+  cursor:pointer;
+  transition: all var(--transition);
+}
+
+.btn:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.6);
+}
+
+/* small utilities */
+.kv{
+  display:flex;
+  flex-direction:column;
+  gap:6px;
+}
+
+.kv .k{ font-size:12px; color:rgba(255,255,255,0.6); }
+.kv .v{ font-size:15px; font-weight:600; color:var(--accent); }
+
+/* Responsive */
+@media (max-width:980px){
+  :root{ --sidebar-w:210px; }
+  .content{ padding:28px; margin-left:var(--sidebar-w); }
+  .card{ width:320px; height:200px; }
+}
+
+@media (max-width:720px){
+  .sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    bottom:auto;
+    width:100%;
+    height:64px;
+    padding:10px 14px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    gap:10px;
+    backdrop-filter: blur(6px);
+    overflow:auto;
+  }
+  .sidebar .logo{ font-size:18px; margin-right:8px;}
+  .sidebar .item{ padding:8px 10px; font-size:13px; border-radius:8px; white-space:nowrap; }
+  .content{ margin-left:0; padding-top:86px; padding-left:18px; padding-right:18px; }
+  .card{ width:100%; max-width:520px; margin:auto; transform:none !important; }
+}
+
+/* Small helpers for link look */
+a { color:inherit; }
+
+/* ---------- Secciones adicionales para index / portafolio ---------- */
+
+/* Hero / panel tweaks */
+.hero{
+  display:block;
+  border-radius: var(--radius);
+  padding:22px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+
+/* Grid project cards (preview) */
+.panel h3{ font-size:16px; margin-bottom:6px; }
+.panel p.text{ margin-bottom:8px; }
+
+/* Form styles inside panels */
+form input, form textarea {
+  width:100%;
+  box-sizing:border-box;
+  outline:none;
+  resize:vertical;
+}
+
+#download-cv {
+  text-decoration:none;
+}
+
+/* improve accessibility focus */
+.sidebar .item:focus, .btn:focus { outline:2px solid rgba(212,175,55,0.12); outline-offset:3px; }
+
+/* small screens adjustments for hero layout */
+@media (max-width:980px){
+  .hero { padding:18px; }
+  .hero .card { margin-top:18px; }
+}
+
+/* --- Extensiones para QR, previews y formularios --- */
+
+#projects-preview .panel img, #projects-list .panel img {
+  width:100%;
+  height:140px;
+  object-fit:cover;
+  border-radius:8px;
+  border:1px solid rgba(255,255,255,0.02);
+}
+
+#projects-list .panel { display:flex; flex-direction:column; justify-content:space-between; }
+
+
+/* file input in settings */
+#import-file { display:block; }
+
+/* small text in forms */
+small { font-size:12px; color:rgba(255,255,255,0.45); }

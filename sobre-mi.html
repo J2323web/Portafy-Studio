@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Perfil - Portafy Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2 class="logo">PS</h2>
+    <a href="./index.html" class="item">🏠 Inicio</a>
+    <a href="./proyectos.html" class="item">📁 Mis Portafolios</a>
+    <a href="./crear-portafolio.html" class="item">✨ Crear Portafolio</a>
+    <a href="./sobre-mi.html" class="item">👤 Perfil</a>
+    <a href="./contacto.html" class="item">✉️ Contacto</a>
+    <a href="./configuracion.html" class="item">⚙️ Ajustes</a>
+  </div>
+
+  <main class="content">
+    <h1 class="title">Mi Perfil</h1>
+
+    <div class="grid" style="margin-top:12px;">
+      <div class="panel" style="max-width:520px;">
+        <h3 style="color:var(--gold);">Información del usuario</h3>
+        <form id="profile-form" style="display:flex; flex-direction:column; gap:10px; margin-top:10px;">
+          <input id="u-name" placeholder="Tu nombre" style="padding:10px; border-radius:8px;" />
+          <select id="u-gender" style="padding:10px; border-radius:8px;">
+            <option value="neutral">Neutral</option>
+            <option value="male">Masculino</option>
+            <option value="female">Femenino</option>
+          </select>
+          <textarea id="u-bio" placeholder="Breve descripción" rows="3" style="padding:10px; border-radius:8px;"></textarea>
+          <div style="display:flex; gap:8px;">
+            <button type="button" class="btn" id="save-profile">Guardar Perfil</button>
+            <button type="button" class="btn" id="reset-profile">Restaurar</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel" style="max-width:420px;">
+        <h3 style="color:var(--gold);">Tarjeta Portafy</h3>
+        <div class="card" id="profile-card-2">
+          <div class="card-top">
+            <h2 id="card2-name">Portafy Studio</h2>
+            <span class="chip"></span>
+          </div>
+
+          <div style="display:flex; gap:12px; align-items:center; margin-top:18px;">
+            <div id="card2-avatar" style="width:84px; height:84px; border-radius:12px; overflow:hidden; background:linear-gradient(180deg,#0f0f0f,#141414); display:flex; align-items:center; justify-content:center;">
+              <!-- avatar -->
+            </div>
+
+            <div style="flex:1;">
+              <div class="card-number" id="card2-id">ID: —</div>
+              <div class="card-footer" style="margin-top:10px;">
+                <div>
+                  <p class="label">REGISTRO</p>
+                  <p id="card2-date">—</p>
+                </div>
+                <div class="logo-card">PS</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:12px; align-items:center; margin-top:14px;">
+            <a id="qr-link-2" href="#" target="_blank"><img id="qr-img-2" alt="QR" style="width:88px; height:88px; border-radius:8px;"/></a>
+            <div style="flex:1;">
+              <div id="barcode-visual-2" style="height:30px; border-radius:6px; display:flex; align-items:center; justify-content:center; cursor:pointer;">
+                <span id="barcode-text-2" style="letter-spacing:2px;">—</span>
+              </div>
+              <small style="display:block; margin-top:6px; color:rgba(255,255,255,0.45);">Comparte tu tarjeta</small>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/card.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

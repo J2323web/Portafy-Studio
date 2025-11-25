@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto - Portafy Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2 class="logo">PS</h2>
+    <a href="./index.html" class="item">🏠 Inicio</a>
+    <a href="./proyectos.html" class="item">📁 Mis Portafolios</a>
+    <a href="./crear-portafolio.html" class="item">✨ Crear Portafolio</a>
+    <a href="./sobre-mi.html" class="item">👤 Perfil</a>
+    <a href="./contacto.html" class="item">✉️ Contacto</a>
+    <a href="./configuracion.html" class="item">⚙️ Ajustes</a>
+  </div>
+
+  <main class="content">
+    <h1 class="title">Contacto</h1>
+
+    <div class="panel" style="max-width:720px;">
+      <form id="contact-form" style="display:flex; flex-direction:column; gap:10px;">
+        <input id="c-name" placeholder="Tu nombre" style="padding:10px; border-radius:8px;" />
+        <input id="c-email" placeholder="Tu correo" style="padding:10px; border-radius:8px;" />
+        <textarea id="c-msg" placeholder="Tu mensaje" rows="4" style="padding:10px; border-radius:8px;"></textarea>
+        <div style="display:flex; gap:8px;">
+          <button type="button" class="btn" id="send-contact">Enviar (demo)</button>
+        </div>
+        <p id="contact-result" style="color:var(--gold);"></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

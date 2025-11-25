@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crear Portafolio - Portafy Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2 class="logo">PS</h2>
+    <a href="./index.html" class="item">🏠 Inicio</a>
+    <a href="./proyectos.html" class="item">📁 Mis Portafolios</a>
+    <a href="./crear-portafolio.html" class="item">✨ Crear Portafolio</a>
+    <a href="./sobre-mi.html" class="item">👤 Perfil</a>
+    <a href="./contacto.html" class="item">✉️ Contacto</a>
+    <a href="./configuracion.html" class="item">⚙️ Ajustes</a>
+    <div class="small">Portafy Studio</div>
+  </div>
+
+  <main class="content">
+    <h1 class="title">Crear un nuevo Portafolio</h1>
+
+    <div class="panel">
+      <p class="text">Llena los campos y pulsa "Guardar". Esto guardará el portafolio en tu navegador.</p>
+
+      <form id="create-portfolio-form" style="display:flex; flex-direction:column; gap:12px; margin-top:12px;">
+        <input id="p-title" placeholder="Título del portafolio" required style="padding:12px; border-radius:10px; border:1px solid rgba(255,255,255,0.04); background:transparent; color:var(--accent)" />
+        <input id="p-category" placeholder="Categoría (Web, UI, Game...)" style="padding:12px; border-radius:10px;" />
+        <textarea id="p-desc" placeholder="Descripción breve" rows="4" style="padding:12px; border-radius:10px;"></textarea>
+
+        <div style="display:flex; gap:8px; align-items:center;">
+          <input id="p-image" placeholder="URL imagen de portada (opcional)" style="flex:1; padding:12px; border-radius:10px;" />
+          <button type="button" class="btn" id="btn-create">Guardar</button>
+        </div>
+
+        <div id="create-msg" style="color:var(--gold); font-weight:600;"></div>
+      </form>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

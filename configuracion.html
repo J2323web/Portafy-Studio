@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ajustes - Portafy Studio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="sidebar">
+    <h2 class="logo">PS</h2>
+    <a href="./index.html" class="item">🏠 Inicio</a>
+    <a href="./proyectos.html" class="item">📁 Mis Portafolios</a>
+    <a href="./crear-portafolio.html" class="item">✨ Crear Portafolio</a>
+    <a href="./sobre-mi.html" class="item">👤 Perfil</a>
+    <a href="./contacto.html" class="item">✉️ Contacto</a>
+    <a href="./configuracion.html" class="item">⚙️ Ajustes</a>
+  </div>
+
+  <main class="content">
+    <h1 class="title">Ajustes</h1>
+
+    <div class="grid">
+      <div class="panel">
+        <h3 style="color:var(--gold);">Tema</h3>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button id="theme-dark" class="btn">Oscuro</button>
+          <button id="theme-light" class="btn">Claro</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3 style="color:var(--gold);">Datos</h3>
+        <div style="display:flex; gap:8px; margin-top:8px;">
+          <button id="export-data" class="btn">Exportar JSON</button>
+          <button id="import-data" class="btn">Importar JSON</button>
+          <button id="reset-all" class="btn">Restaurar todo</button>
+        </div>
+        <input type="file" id="import-file" accept=".json" style="display:none; margin-top:8px;" />
+      </div>
+    </div>
+
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
